@@ -1,6 +1,9 @@
 # IBM HR Analytics - Employee Attrition Prediction
 
 A Streamlit web application that predicts employee attrition risk using machine learning with Random Forest classifier.
+<img width="1105" height="811" alt="image" src="https://github.com/user-attachments/assets/2774bd8f-aba6-4711-90cb-03fcf1c40dfe" />
+
+
 
 ##  Features
 
